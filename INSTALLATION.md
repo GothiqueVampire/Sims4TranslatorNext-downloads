@@ -12,7 +12,7 @@
 
 ### Install
 
-1. Download the [RC2 Compat ZIP](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/Sims4TranslatorNext-Windows10-11-x64-1.2.7-RC2-Compat.zip). Compare its SHA-256 with the [checksum next to the download](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/SHA256.txt), then extract the ZIP.
+1. Download the [RC2 Compat ZIP](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/Sims4TranslatorNext-Windows10-11-x64-1.2.7-RC2-Compat.zip). Compare its SHA-256 with the [checksum next to the download](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/SHA256.txt), then extract the ZIP.
 2. **The installer is unsigned.** Windows may display a security warning or identify the publisher as unknown. Compare the SHA-256 of the extracted setup with `SHA256.txt` **inside** the ZIP before running it. Run this command in PowerShell from the extracted folder.
 
    ```powershell
@@ -24,7 +24,7 @@
 
 The ZIP includes a Dutch `LEES-MIJ.md`. This online guide is available in both languages. The `Licenties` folder contains license notices and source references. `Bibliotheek-broncode-Windows.zip` contains source archives for Qt, PySide6, Shiboken6 and Mesa. You only need Setup to install the app.
 
-[How to report a problem](REPORTING.md#english) · [Back to the prerelease](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
+[How to report a problem](REPORTING.md#english) · [Back to the prerelease](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
 
 **GothiqueSimmer is the creator and developer.** AI tools assisted with research, programming, testing and documentation. The Sims 4 Translator Next is an independent tool. EA and Maxis are unaffiliated with this release.
 
@@ -38,7 +38,7 @@ The ZIP includes a Dutch `LEES-MIJ.md`. This online guide is available in both l
 
 ### Installeren
 
-1. Download de [RC2 Compat-ZIP](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/Sims4TranslatorNext-Windows10-11-x64-1.2.7-RC2-Compat.zip). Vergelijk de SHA-256 met de [controlesom naast de download](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/SHA256.txt) en pak de ZIP uit.
+1. Download de [RC2 Compat-ZIP](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/Sims4TranslatorNext-Windows10-11-x64-1.2.7-RC2-Compat.zip). Vergelijk de SHA-256 met de [controlesom naast de download](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/download/v1.2.7-rc.2-compat/SHA256.txt) en pak de ZIP uit.
 2. **De installer is ongetekend.** Windows kan een beveiligingsmelding of een melding over een onbekende uitgever tonen. Vergelijk de SHA-256 van het uitgepakte Setup-bestand met `SHA256.txt` **in** de ZIP voordat je Setup uitvoert. Gebruik deze opdracht in PowerShell vanuit de uitgepakte map.
 
    ```powershell
@@ -50,6 +50,6 @@ The ZIP includes a Dutch `LEES-MIJ.md`. This online guide is available in both l
 
 In de ZIP staat een Nederlandstalige `LEES-MIJ.md`. Deze online handleiding is in beide talen beschikbaar. In de map `Licenties` staan licentieteksten en bronvermeldingen. `Bibliotheek-broncode-Windows.zip` bevat bronarchieven voor Qt, PySide6, Shiboken6 en Mesa. Voor de installatie van de app heb je alleen Setup nodig.
 
-[Een probleem melden](REPORTING.md#nederlands) · [Terug naar de prerelease](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
+[Een probleem melden](REPORTING.md#nederlands) · [Terug naar de prerelease](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
 
 **GothiqueSimmer is de maker en ontwikkelaar.** AI-hulpmiddelen ondersteunden onderzoek, programmeren, testen en documentatie. The Sims 4 Translator Next is een onafhankelijk hulpmiddel. EA en Maxis zijn niet betrokken bij deze uitgave.

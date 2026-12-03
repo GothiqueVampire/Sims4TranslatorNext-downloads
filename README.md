@@ -8,7 +8,7 @@ The Sims 4 Translator Next helps you translate text in The Sims 4 mods and save 
 
 ### Download and support
 
-- [The Sims 4 Translator Next 1.2.7 RC2 Compat prerelease](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
+- [The Sims 4 Translator Next 1.2.7 RC2 Compat prerelease](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
 - [Installation guide](INSTALLATION.md#english)
 - [How to report a problem](REPORTING.md#english)
 
@@ -26,7 +26,7 @@ Met The Sims 4 Translator Next kun je teksten uit The Sims 4-mods vertalen en de
 
 ### Downloaden en ondersteuning
 
-- [The Sims 4 Translator Next 1.2.7 RC2 Compat-prerelease](https://github.com/AngelRosa416/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
+- [The Sims 4 Translator Next 1.2.7 RC2 Compat-prerelease](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
 - [Installatiehandleiding](INSTALLATION.md#nederlands)
 - [Een probleem melden](REPORTING.md#nederlands)
 
