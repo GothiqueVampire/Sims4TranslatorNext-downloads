@@ -10,8 +10,8 @@ This maintenance prerelease fixes the problem where unfinished translations prev
 
 ### What's fixed?
 
-- **Ctrl+S — Save project:** save the entire editable project (.s4tproj.json), including unfinished translations and rows with technical errors. Reopen it later via Open.
-- **F12 / Ctrl+Shift+S — Export:** create a Sims 4 translation package separately. Technical errors still prevent an invalid full export; you may optionally export valid rows to a new package after the complete project has been saved.
+- **Ctrl+S — Save:** save all entered translations in a regular `.package` file, even when some rows are unfinished, unapproved or contain technical warnings.
+- **F12 / Ctrl+Shift+S — Save as…:** choose a new `.package` filename or location. Technical warnings remain visible; review them before using the package in The Sims 4. Earlier JSON projects can still be opened for recovery. No JSON save is required.
 - Improved technical error navigation, handling of translatable S/P code content and protection of Sims tokens.
 - Enter approves the active row and advances to the next visible pending row; Shift+Enter inserts a newline.
 - Fixes for editor focus and scrolling, undo/redo, dictionary replacement, font weights and #/ID column visibility.
@@ -20,7 +20,7 @@ This maintenance prerelease fixes the problem where unfinished translations prev
 
 Close the existing application and back up your translations, projects and RC2 user data. Extract the complete download, verify the SHA-256 checksums, and run Setup. Choose the existing RC2 installation directory for an in-place update. Keep copies of your original mods.
 
-Windows 11 x64: automated tests passed, including upgrade from public RC2 Compat, startup, normal shutdown and settings retention. 335 Python tests and the Windows Qt regression suite passed. The 53 original native runtime binaries were retained byte-for-byte.
+Windows 11 x64: automated tests passed, including upgrade from public RC2 Compat, startup, normal shutdown and settings retention. 335 Python tests and the Windows Qt regression suite passed, including saving all 106 translations with 105 warnings to actual packages. The 53 original native runtime binaries were retained byte-for-byte.
 
 Windows 10 x64 22H2 (build 19045): technically compatible according to analysis; practical verification remains pending. Microsoft Visual C++ Redistributable x64 14.51.36247 or later required. No separate Python installation required.
 
@@ -34,8 +34,8 @@ Deze onderhoudsprerelease verhelpt het probleem waarbij onvoltooide vertalingen 
 
 ### Wat is opgelost?
 
-- **Ctrl+S — Project opslaan:** bewaar je volledige bewerkbare project (.s4tproj.json), ook met onvoltooide vertalingen of technisch ongeldige regels. Open het later via Openen.
-- **F12 / Ctrl+Shift+S — Exporteren:** maak afzonderlijk een vertaalpackage voor De Sims 4. Technische fouten blijven een ongeldige volledige export blokkeren; desgewenst kun je geldige regels naar een nieuw package exporteren nadat het volledige project is bewaard.
+- **Ctrl+S — Opslaan:** bewaar alle ingevoerde vertaalteksten in een normaal `.package`-bestand, ook als regels onvoltooid zijn, nog niet goedgekeurd zijn of technische waarschuwingen bevatten.
+- **F12 / Ctrl+Shift+S — Opslaan als…:** kies een nieuwe `.package`-bestandsnaam of locatie. Technische waarschuwingen blijven zichtbaar; controleer ze voor gebruik in De Sims 4. Eerdere JSON-projecten blijven te openen voor herstel. Opslaan in JSON is niet verplicht.
 - Betere foutnavigatie, behandeling van vertaalbare S/P-code-inhoud en bescherming van Sims-codes.
 - Enter keurt de actieve regel goed en gaat naar de volgende zichtbare openstaande regel; Shift+Enter maakt een nieuwe regel.
 - Correcties voor editorfocus, scrollpositie, ongedaan maken en opnieuw uitvoeren, woordenboekvervanging, letterdiktes en het tonen/verbergen van # en ID.
@@ -44,7 +44,7 @@ Deze onderhoudsprerelease verhelpt het probleem waarbij onvoltooide vertalingen 
 
 Sluit de bestaande applicatie en maak een reservekopie van je vertalingen, projecten en RC2-gebruikersgegevens. Pak de volledige download uit, controleer de SHA-256-controlesommen en voer Setup uit. Kies dezelfde installatiemap als RC2 om de bestaande installatie bij te werken. Bewaar kopieën van je oorspronkelijke mods.
 
-Windows 11 x64: automatische tests geslaagd, inclusief upgrade vanaf openbare RC2 Compat, opstarten, normaal afsluiten en behoud van instellingen. 335 Python-tests en de Windows Qt-regressietests zijn geslaagd. De 53 oorspronkelijke native runtimebestanden zijn byte voor byte behouden.
+Windows 11 x64: automatische tests geslaagd, inclusief upgrade vanaf openbare RC2 Compat, opstarten, normaal afsluiten en behoud van instellingen. 335 Python-tests en de Windows Qt-regressietests zijn geslaagd, inclusief het opslaan van alle 106 vertaalteksten met 105 waarschuwingen in echte packages. De 53 oorspronkelijke native runtimebestanden zijn byte voor byte behouden.
 
 Windows 10 x64 22H2 (build 19045): technisch compatibel volgens analyse; praktijktest staat nog open. Microsoft Visual C++ Redistributable x64 14.51.36247 of nieuwer vereist. Geen aparte Python-installatie nodig.
 
