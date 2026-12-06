@@ -1,0 +1,31 @@
+name: Clean up RC3 transfer and correct release tag
+on:
+  push:
+    branches:
+      - release/rc3-save-hotfix
+    paths:
+      - '.github/workflows/rc3-release-cleanup.yml'
+permissions:
+  contents: write
+  actions: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Remove unused temporary transfer key
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "GothiqueVampire/Sims4TranslatorNext-downloads"
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true
+          gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/16005846619"
+          echo "Temporary key artifact removed."
+      - name: Correct only the RC3 version tag
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/471455476" > before.json
+          python -c 'import json; d=json.load(open("before.json")); assert d["id"]==471455476 and d["prerelease"] and d["tag_name"] in ("untagged-5837f9e2456bbec189e1","v1.2.7-rc.3-compat") and "No JSON save is required" in d["body"]'
+          gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/471455476" -f tag_name=v1.2.7-rc.3-compat -f target_commitish=main > after.json
+          python -c 'import json; d=json.load(open("after.json")); assert d["tag_name"]=="v1.2.7-rc.3-compat"; print(d["html_url"])'
+          gh api "repos/$GITHUB_REPOSITORY/releases/468123296" --jq '.tag_name' | grep -Fx v1.2.7-rc.2-compat
