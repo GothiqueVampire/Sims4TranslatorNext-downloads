@@ -16,13 +16,13 @@ The application name deliberately does not include a personal translator name. Y
 ### Current versions
 
 - **Official Beta:** 1.2
-- **Latest prerelease:** 1.2.7 RC2 Compat
+- **Latest prerelease:** 1.2.7 RC3 Compat
 
 The latest prerelease is distributed as a standard Windows installer. There is no need to install Python or pip, or use the command prompt.
 
 ### Download
 
-- [Latest prerelease – 1.2.7 RC2 Compat](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
+- [Latest prerelease – 1.2.7 RC3 Compat](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.3-compat)
 - [All releases](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases)
 - [Installation guide](INSTALLATION.md#english)
 - [Report an issue](REPORTING.md#english)
@@ -71,7 +71,7 @@ The latest prerelease is distributed as a standard Windows installer. There is n
 3. Review new or modified source text.
 4. Use automatic translation, the dictionary or manual editing where needed.
 5. Mark reviewed translations as completed.
-6. Save the project and export the translated `.package` file.
+6. Save your translation directly as a `.package` using Save or Save As. Unfinished translations and technical warnings do not prevent manual saving; review the warnings before using the package in The Sims 4.
 
 The application is designed to avoid unnecessarily overwriting previously reviewed translations when a mod is updated.
 
@@ -89,24 +89,24 @@ Word combinations are handled more carefully. Terms such as **Food Stall** or **
 |---|---|
 | Windows 11 x64 | Tested |
 | Windows 10 x64 22H2 – Build 19045 | Technically compatible based on analysis; practical testing pending |
-| Older Windows versions | Not supported by the RC2 Compat installer |
+| Older Windows versions | Not supported by the RC3 Compat installer |
 | macOS and Linux | No native release currently available |
 
 **Additional requirement:** Microsoft Visual C++ Redistributable x64 14.51.36247 or later.
 
 ### Installation
 
-1. Download the latest RC2 Compat ZIP from the Releases page.
+1. Download the latest RC3 Compat ZIP from the Releases page.
 2. Verify the download using the supplied SHA-256 checksum.
 3. Extract the ZIP file.
-4. Run `Sims4TranslatorNext-Windows10-11-x64-1.2.7-RC2-Compat-Setup.exe`.
+4. Run `Sims4TranslatorNext-Windows-1.2.7-RC3-Setup.exe`.
 5. Follow the installation instructions.
 
 No separate Python installation is required.
 
 The installer is currently unsigned. Windows may display a SmartScreen warning or identify the publisher as unknown. Instructions for verifying the download are provided in the installation guide.
 
-The RC2 Compat prerelease uses its own installation and settings, separate from the official beta.
+RC3 Compat updates the existing RC2 installation and retains its settings profile, separate from the official beta. The installed shortcut still uses the RC2 name.
 
 ### Project status
 
@@ -143,13 +143,13 @@ De programmanaam bevat bewust geen persoonlijke vertalersnaam. Je eigen vertaler
 ### Huidige versies
 
 - **Officiële bèta:** 1.2
-- **Nieuwste prerelease:** 1.2.7 RC2 Compat
+- **Nieuwste prerelease:** 1.2.7 RC3 Compat
 
 De nieuwste prerelease wordt geleverd als een normale Windows-installer. Gebruikers hoeven geen Python of pip te installeren en hoeven geen opdrachtprompt te gebruiken.
 
 ### Downloaden
 
-- [Nieuwste prerelease – 1.2.7 RC2 Compat](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.2-compat)
+- [Nieuwste prerelease – 1.2.7 RC3 Compat](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases/tag/v1.2.7-rc.3-compat)
 - [Alle releases](https://github.com/GothiqueVampire/Sims4TranslatorNext-downloads/releases)
 - [Installatiehandleiding](INSTALLATION.md#nederlands)
 - [Een probleem melden](REPORTING.md#nederlands)
@@ -198,7 +198,7 @@ De nieuwste prerelease wordt geleverd als een normale Windows-installer. Gebruik
 3. Controleer nieuwe of gewijzigde brontekst.
 4. Gebruik automatisch vertalen, het woordenboek of handmatig bewerken waar nodig.
 5. Markeer gecontroleerde vertalingen als voltooid.
-6. Sla het project op en exporteer het vertaalde `.package`-bestand.
+6. Sla je vertaling rechtstreeks op als `.package` met Opslaan of Opslaan als. Onvoltooide vertalingen en technische waarschuwingen blokkeren handmatig opslaan niet; controleer de waarschuwingen voor gebruik in De Sims 4.
 
 Het programma is ontworpen om bij mod-updates niet onnodig eerder gecontroleerde vertalingen te overschrijven.
 
@@ -216,24 +216,24 @@ Woordcombinaties worden voorzichtiger behandeld. Termen zoals **Food Stall** of 
 |---|---|
 | Windows 11 x64 | Getest |
 | Windows 10 x64 22H2 – Build 19045 | Technisch compatibel volgens analyse; praktijktest staat nog open |
-| Oudere Windows-versies | Niet ondersteund door de RC2 Compat-installer |
+| Oudere Windows-versies | Niet ondersteund door de RC3 Compat-installer |
 | macOS en Linux | Momenteel geen native release beschikbaar |
 
 **Aanvullende vereiste:** Microsoft Visual C++ Redistributable x64 14.51.36247 of nieuwer.
 
 ### Installatie
 
-1. Download de nieuwste RC2 Compat-ZIP via de Releases-pagina.
+1. Download de nieuwste RC3 Compat-ZIP via de Releases-pagina.
 2. Controleer de download met de meegeleverde SHA-256-controlesom.
 3. Pak het ZIP-bestand uit.
-4. Start `Sims4TranslatorNext-Windows10-11-x64-1.2.7-RC2-Compat-Setup.exe`.
+4. Start `Sims4TranslatorNext-Windows-1.2.7-RC3-Setup.exe`.
 5. Volg de installatie-instructies.
 
 Er is geen aparte Python-installatie nodig.
 
 De installer is momenteel niet digitaal ondertekend. Windows kan daarom een SmartScreen-waarschuwing of een melding over een onbekende uitgever tonen. In de installatiehandleiding staat hoe je de download kunt controleren.
 
-De RC2 Compat-prerelease gebruikt een eigen installatie en instellingen, afzonderlijk van de officiële bèta.
+RC3 Compat werkt de bestaande RC2-installatie bij en behoudt het bijbehorende instellingenprofiel, los van de officiële bèta. De snelkoppeling behoudt de RC2-naam.
 
 ### Projectstatus
 
