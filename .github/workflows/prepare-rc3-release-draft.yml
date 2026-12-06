@@ -28,8 +28,12 @@ jobs:
           python -c 'import json; d=json.load(open("rc2-before.json")); assert not d["isDraft"] and len(d["assets"])==2'
           gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[] | select(.tag_name=="v1.2.7-rc.3-compat") | [.id,.draft,.html_url] | @tsv' > existing.txt
           if [ -s existing.txt ]; then
-            echo "RC3 release already exists; refusing to overwrite it."
-            cat existing.txt
+            # Update only our unpublished, empty RC3 draft. Never touch RC2.
+            gh api "repos/$GITHUB_REPOSITORY/releases/471455476" > draft-before.json
+            python -c 'import json; d=json.load(open("draft-before.json")); assert d["tag_name"]=="v1.2.7-rc.3-compat" and d["draft"] and not d["assets"]'
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/releases/471455476" -F body=@RC3_RELEASE_NOTES.md --silent
+            gh api "repos/$GITHUB_REPOSITORY/releases/471455476" > draft-after.json
+            python -c 'import json; d=json.load(open("draft-after.json")); assert d["draft"] and not d["assets"] and d["body"]==open("RC3_RELEASE_NOTES.md").read(); print("Corrected RC3 draft verified:",d["html_url"])'
             exit 0
           fi
           gh release create "$tag" \
