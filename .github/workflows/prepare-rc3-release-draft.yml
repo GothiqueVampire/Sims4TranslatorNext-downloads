@@ -1,0 +1,43 @@
+name: Prepare official RC3 hotfix release draft
+on:
+  push:
+    branches:
+      - release/rc3-save-hotfix
+    paths:
+      - '.github/workflows/prepare-rc3-release-draft.yml'
+permissions:
+  contents: write
+concurrency:
+  group: prepare-rc3-release-draft
+  cancel-in-progress: false
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create RC3 draft only, retain existing public RC2 release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = "GothiqueVampire/Sims4TranslatorNext-downloads"
+          test "$GITHUB_REF" = "refs/heads/release/rc3-save-hotfix"
+          tag=v1.2.7-rc.3-compat
+          gh release view v1.2.7-rc.2-compat --json tagName,isDraft,assets > rc2-before.json
+          python -c 'import json; d=json.load(open("rc2-before.json")); assert not d["isDraft"] and len(d["assets"])==2'
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[] | select(.tag_name=="v1.2.7-rc.3-compat") | [.id,.draft,.html_url] | @tsv' > existing.txt
+          if [ -s existing.txt ]; then
+            echo "RC3 release already exists; refusing to overwrite it."
+            cat existing.txt
+            exit 0
+          fi
+          gh release create "$tag" \
+            --draft --prerelease --target main \
+            --title "The Sims 4 Translator Next 1.2.7 RC3 Compat — Save Hotfix" \
+            --notes-file RC3_RELEASE_NOTES.md
+          gh release view "$tag" --json tagName,isDraft,isPrerelease,assets,url > rc3-draft.json
+          python -c 'import json; d=json.load(open("rc3-draft.json")); assert d["isDraft"] and d["isPrerelease"] and not d["assets"]; print("Draft URL:",d["url"])'
+          gh release view v1.2.7-rc.2-compat --json tagName,isDraft,assets > rc2-after.json
+          cmp rc2-before.json rc2-after.json
+          echo "Draft created; upload only the exact verified distribution ZIP and its checksum before publication."
