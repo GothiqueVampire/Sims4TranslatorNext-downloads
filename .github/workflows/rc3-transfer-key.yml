@@ -1,0 +1,30 @@
+name: Prepare secure one-time RC3 asset transfer
+on:
+  push:
+    branches:
+      - release/rc3-save-hotfix
+    paths:
+      - '.github/workflows/rc3-transfer-key.yml'
+permissions:
+  contents: read
+jobs:
+  key:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm repository is private
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true
+      - name: Generate one-time transfer encryption key
+        run: |
+          set -euo pipefail
+          umask 077
+          openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:4096 -out "$RUNNER_TEMP/transfer-key.pem" 2>/dev/null
+          openssl pkey -in "$RUNNER_TEMP/transfer-key.pem" -pubout
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc3-transfer-key-private
+          path: ${{ runner.temp }}/transfer-key.pem
+          if-no-files-found: error
+          retention-days: 1
